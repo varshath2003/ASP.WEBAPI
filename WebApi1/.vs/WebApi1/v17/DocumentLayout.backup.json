@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SSD\\source\\repos\\WebApi1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{01CC9992-6243-46EE-B9A2-49A57521F50E}|Webapi1\\Webapi1.csproj|c:\\users\\ssd\\source\\repos\\webapi1\\webapi1\\models\\registerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01CC9992-6243-46EE-B9A2-49A57521F50E}|Webapi1\\Webapi1.csproj|solutionrelative:webapi1\\models\\registerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01CC9992-6243-46EE-B9A2-49A57521F50E}|Webapi1\\Webapi1.csproj|c:\\users\\ssd\\source\\repos\\webapi1\\webapi1\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01CC9992-6243-46EE-B9A2-49A57521F50E}|Webapi1\\Webapi1.csproj|solutionrelative:webapi1\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01CC9992-6243-46EE-B9A2-49A57521F50E}|Webapi1\\Webapi1.csproj|c:\\users\\ssd\\source\\repos\\webapi1\\webapi1\\controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01CC9992-6243-46EE-B9A2-49A57521F50E}|Webapi1\\Webapi1.csproj|solutionrelative:webapi1\\controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01CC9992-6243-46EE-B9A2-49A57521F50E}|Webapi1\\Webapi1.csproj|c:\\users\\ssd\\source\\repos\\webapi1\\webapi1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{01CC9992-6243-46EE-B9A2-49A57521F50E}|Webapi1\\Webapi1.csproj|solutionrelative:webapi1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01CC9992-6243-46EE-B9A2-49A57521F50E}|Webapi1\\Webapi1.csproj|c:\\users\\ssd\\source\\repos\\webapi1\\webapi1\\models\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01CC9992-6243-46EE-B9A2-49A57521F50E}|Webapi1\\Webapi1.csproj|solutionrelative:webapi1\\models\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01CC9992-6243-46EE-B9A2-49A57521F50E}|Webapi1\\Webapi1.csproj|c:\\users\\ssd\\source\\repos\\webapi1\\webapi1\\models\\registercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01CC9992-6243-46EE-B9A2-49A57521F50E}|Webapi1\\Webapi1.csproj|solutionrelative:webapi1\\models\\registercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01CC9992-6243-46EE-B9A2-49A57521F50E}|Webapi1\\Webapi1.csproj|c:\\users\\ssd\\source\\repos\\webapi1\\webapi1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01CC9992-6243-46EE-B9A2-49A57521F50E}|Webapi1\\Webapi1.csproj|solutionrelative:webapi1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegisterContext.cs",
+              "DocumentMoniker": "C:\\Users\\SSD\\source\\repos\\WebApi1\\WebApi1\\Models\\RegisterContext.cs",
+              "RelativeDocumentMoniker": "WebApi1\\Models\\RegisterContext.cs",
+              "ToolTip": "C:\\Users\\SSD\\source\\repos\\WebApi1\\WebApi1\\Models\\RegisterContext.cs",
+              "RelativeToolTip": "WebApi1\\Models\\RegisterContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T06:36:10.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\SSD\\source\\repos\\WebApi1\\WebApi1\\Program.cs",
+              "RelativeDocumentMoniker": "WebApi1\\Program.cs",
+              "ToolTip": "C:\\Users\\SSD\\source\\repos\\WebApi1\\WebApi1\\Program.cs",
+              "RelativeToolTip": "WebApi1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T17:40:05.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Users\\SSD\\source\\repos\\WebApi1\\WebApi1\\Startup.cs",
+              "RelativeDocumentMoniker": "WebApi1\\Startup.cs",
+              "ToolTip": "C:\\Users\\SSD\\source\\repos\\WebApi1\\WebApi1\\Startup.cs*",
+              "RelativeToolTip": "WebApi1\\Startup.cs*",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T16:59:48.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegisterController.cs",
+              "DocumentMoniker": "C:\\Users\\SSD\\source\\repos\\WebApi1\\WebApi1\\Controllers\\RegisterController.cs",
+              "RelativeDocumentMoniker": "WebApi1\\Controllers\\RegisterController.cs",
+              "ToolTip": "C:\\Users\\SSD\\source\\repos\\WebApi1\\WebApi1\\Controllers\\RegisterController.cs*",
+              "RelativeToolTip": "WebApi1\\Controllers\\RegisterController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T16:54:25.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RegisterRepository.cs",
+              "DocumentMoniker": "C:\\Users\\SSD\\source\\repos\\WebApi1\\WebApi1\\Models\\RegisterRepository.cs",
+              "RelativeDocumentMoniker": "WebApi1\\Models\\RegisterRepository.cs",
+              "ToolTip": "C:\\Users\\SSD\\source\\repos\\WebApi1\\WebApi1\\Models\\RegisterRepository.cs*",
+              "RelativeToolTip": "WebApi1\\Models\\RegisterRepository.cs*",
+              "ViewState": "AgIAAAMAAAAAAAAAAADwvycAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T16:41:27.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Register.cs",
+              "DocumentMoniker": "C:\\Users\\SSD\\source\\repos\\WebApi1\\WebApi1\\Models\\Register.cs",
+              "RelativeDocumentMoniker": "WebApi1\\Models\\Register.cs",
+              "ToolTip": "C:\\Users\\SSD\\source\\repos\\WebApi1\\WebApi1\\Models\\Register.cs",
+              "RelativeToolTip": "WebApi1\\Models\\Register.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T16:34:05.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\SSD\\source\\repos\\WebApi1\\WebApi1\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApi1\\appsettings.json",
+              "ToolTip": "C:\\Users\\SSD\\source\\repos\\WebApi1\\WebApi1\\appsettings.json*",
+              "RelativeToolTip": "WebApi1\\appsettings.json*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-03T16:25:46.318Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

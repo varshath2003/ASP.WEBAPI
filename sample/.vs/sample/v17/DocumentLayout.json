@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SSD\\source\\repos\\sample\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4CC142EF-DEDE-4E26-9EEC-E6BC287DF3F6}|sample.csproj|c:\\users\\ssd\\source\\repos\\sample\\views\\register\\read.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4CC142EF-DEDE-4E26-9EEC-E6BC287DF3F6}|sample.csproj|solutionrelative:views\\register\\read.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CC142EF-DEDE-4E26-9EEC-E6BC287DF3F6}|sample.csproj|c:\\users\\ssd\\source\\repos\\sample\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4CC142EF-DEDE-4E26-9EEC-E6BC287DF3F6}|sample.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CC142EF-DEDE-4E26-9EEC-E6BC287DF3F6}|sample.csproj|c:\\users\\ssd\\source\\repos\\sample\\views\\register\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4CC142EF-DEDE-4E26-9EEC-E6BC287DF3F6}|sample.csproj|solutionrelative:views\\register\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CC142EF-DEDE-4E26-9EEC-E6BC287DF3F6}|sample.csproj|c:\\users\\ssd\\source\\repos\\sample\\controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CC142EF-DEDE-4E26-9EEC-E6BC287DF3F6}|sample.csproj|solutionrelative:controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CC142EF-DEDE-4E26-9EEC-E6BC287DF3F6}|sample.csproj|c:\\users\\ssd\\source\\repos\\sample\\views\\register\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4CC142EF-DEDE-4E26-9EEC-E6BC287DF3F6}|sample.csproj|solutionrelative:views\\register\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4CC142EF-DEDE-4E26-9EEC-E6BC287DF3F6}|sample.csproj|c:\\users\\ssd\\source\\repos\\sample\\models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{4CC142EF-DEDE-4E26-9EEC-E6BC287DF3F6}|sample.csproj|solutionrelative:models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\SSD\\source\\repos\\sample\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\SSD\\source\\repos\\sample\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-08T10:51:06.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Read.cshtml",
+              "DocumentMoniker": "C:\\Users\\SSD\\source\\repos\\sample\\Views\\Register\\Read.cshtml",
+              "RelativeDocumentMoniker": "Views\\Register\\Read.cshtml",
+              "ToolTip": "C:\\Users\\SSD\\source\\repos\\sample\\Views\\Register\\Read.cshtml",
+              "RelativeToolTip": "Views\\Register\\Read.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-08T10:18:24.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\SSD\\source\\repos\\sample\\Models\\Model1.edmx",
+              "RelativeDocumentMoniker": "Models\\Model1.edmx",
+              "ToolTip": "C:\\Users\\SSD\\source\\repos\\sample\\Models\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "Models\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-05-08T10:13:52.341Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\SSD\\source\\repos\\sample\\Views\\Register\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Register\\Create.cshtml",
+              "ToolTip": "C:\\Users\\SSD\\source\\repos\\sample\\Views\\Register\\Create.cshtml",
+              "RelativeToolTip": "Views\\Register\\Create.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAGQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-08T09:59:26.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\SSD\\source\\repos\\sample\\Views\\Register\\Update.cshtml",
+              "RelativeDocumentMoniker": "Views\\Register\\Update.cshtml",
+              "ToolTip": "C:\\Users\\SSD\\source\\repos\\sample\\Views\\Register\\Update.cshtml",
+              "RelativeToolTip": "Views\\Register\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-08T09:54:01.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RegisterController.cs",
+              "DocumentMoniker": "C:\\Users\\SSD\\source\\repos\\sample\\Controllers\\RegisterController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RegisterController.cs",
+              "ToolTip": "C:\\Users\\SSD\\source\\repos\\sample\\Controllers\\RegisterController.cs",
+              "RelativeToolTip": "Controllers\\RegisterController.cs",
+              "ViewState": "AgIAACYAAAAAMzMzMzMbwDsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T08:16:02.317Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

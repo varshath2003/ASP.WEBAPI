@@ -1,0 +1,169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SSD\\source\\repos\\WebAPI2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{92657E22-6A50-4C54-A99A-F1BE7008D035}|Webapi2\\WEBAPI2.csproj|c:\\users\\ssd\\source\\repos\\webapi2\\webapi2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92657E22-6A50-4C54-A99A-F1BE7008D035}|Webapi2\\WEBAPI2.csproj|solutionrelative:webapi2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92657E22-6A50-4C54-A99A-F1BE7008D035}|Webapi2\\WEBAPI2.csproj|c:\\users\\ssd\\source\\repos\\webapi2\\webapi2\\models\\registerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92657E22-6A50-4C54-A99A-F1BE7008D035}|Webapi2\\WEBAPI2.csproj|solutionrelative:webapi2\\models\\registerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92657E22-6A50-4C54-A99A-F1BE7008D035}|Webapi2\\WEBAPI2.csproj|c:\\users\\ssd\\source\\repos\\webapi2\\webapi2\\models\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92657E22-6A50-4C54-A99A-F1BE7008D035}|Webapi2\\WEBAPI2.csproj|solutionrelative:webapi2\\models\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92657E22-6A50-4C54-A99A-F1BE7008D035}|Webapi2\\WEBAPI2.csproj|c:\\users\\ssd\\source\\repos\\webapi2\\webapi2\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92657E22-6A50-4C54-A99A-F1BE7008D035}|Webapi2\\WEBAPI2.csproj|solutionrelative:webapi2\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92657E22-6A50-4C54-A99A-F1BE7008D035}|Webapi2\\WEBAPI2.csproj|c:\\users\\ssd\\source\\repos\\webapi2\\webapi2\\controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92657E22-6A50-4C54-A99A-F1BE7008D035}|Webapi2\\WEBAPI2.csproj|solutionrelative:webapi2\\controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92657E22-6A50-4C54-A99A-F1BE7008D035}|Webapi2\\WEBAPI2.csproj|c:\\users\\ssd\\source\\repos\\webapi2\\webapi2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92657E22-6A50-4C54-A99A-F1BE7008D035}|Webapi2\\WEBAPI2.csproj|solutionrelative:webapi2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92657E22-6A50-4C54-A99A-F1BE7008D035}|Webapi2\\WEBAPI2.csproj|c:\\users\\ssd\\source\\repos\\webapi2\\webapi2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{92657E22-6A50-4C54-A99A-F1BE7008D035}|Webapi2\\WEBAPI2.csproj|solutionrelative:webapi2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92657E22-6A50-4C54-A99A-F1BE7008D035}|Webapi2\\WEBAPI2.csproj|c:\\users\\ssd\\source\\repos\\webapi2\\webapi2\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{92657E22-6A50-4C54-A99A-F1BE7008D035}|Webapi2\\WEBAPI2.csproj|solutionrelative:webapi2\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92657E22-6A50-4C54-A99A-F1BE7008D035}|Webapi2\\WEBAPI2.csproj|c:\\users\\ssd\\source\\repos\\webapi2\\webapi2\\webapi2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{92657E22-6A50-4C54-A99A-F1BE7008D035}|Webapi2\\WEBAPI2.csproj|solutionrelative:webapi2\\webapi2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\SSD\\source\\repos\\WebAPI2\\WebAPI2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebAPI2\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\SSD\\source\\repos\\WebAPI2\\WebAPI2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebAPI2\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T12:35:24.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\SSD\\source\\repos\\WebAPI2\\WebAPI2\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "WebAPI2\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\SSD\\source\\repos\\WebAPI2\\WebAPI2\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "WebAPI2\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-08T12:33:55.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\SSD\\source\\repos\\WebAPI2\\WebAPI2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebAPI2\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\SSD\\source\\repos\\WebAPI2\\WebAPI2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebAPI2\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T12:22:32.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\SSD\\source\\repos\\WebAPI2\\WebAPI2\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "WebAPI2\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\SSD\\source\\repos\\WebAPI2\\WebAPI2\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "WebAPI2\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T12:22:08.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegisterRepository.cs",
+              "DocumentMoniker": "C:\\Users\\SSD\\source\\repos\\WebAPI2\\WebAPI2\\Models\\RegisterRepository.cs",
+              "RelativeDocumentMoniker": "WebAPI2\\Models\\RegisterRepository.cs",
+              "ToolTip": "C:\\Users\\SSD\\source\\repos\\WebAPI2\\WebAPI2\\Models\\RegisterRepository.cs",
+              "RelativeToolTip": "WebAPI2\\Models\\RegisterRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T12:19:52.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Register.cs",
+              "DocumentMoniker": "C:\\Users\\SSD\\source\\repos\\WebAPI2\\WebAPI2\\Models\\Register.cs",
+              "RelativeDocumentMoniker": "WebAPI2\\Models\\Register.cs",
+              "ToolTip": "C:\\Users\\SSD\\source\\repos\\WebAPI2\\WebAPI2\\Models\\Register.cs",
+              "RelativeToolTip": "WebAPI2\\Models\\Register.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T12:18:04.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WEBAPI2.csproj",
+              "DocumentMoniker": "C:\\Users\\SSD\\source\\repos\\Webapi2\\Webapi2\\WEBAPI2.csproj",
+              "RelativeDocumentMoniker": "Webapi2\\WEBAPI2.csproj",
+              "ToolTip": "C:\\Users\\SSD\\source\\repos\\Webapi2\\Webapi2\\WEBAPI2.csproj",
+              "RelativeToolTip": "Webapi2\\WEBAPI2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-08T05:36:22.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\SSD\\source\\repos\\WebAPI2\\WebAPI2\\Program.cs",
+              "RelativeDocumentMoniker": "WebAPI2\\Program.cs",
+              "ToolTip": "C:\\Users\\SSD\\source\\repos\\WebAPI2\\WebAPI2\\Program.cs",
+              "RelativeToolTip": "WebAPI2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:55:43.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegisterController.cs",
+              "DocumentMoniker": "C:\\Users\\SSD\\source\\repos\\WebAPI2\\WebAPI2\\Controllers\\RegisterController.cs",
+              "RelativeDocumentMoniker": "WebAPI2\\Controllers\\RegisterController.cs",
+              "ToolTip": "C:\\Users\\SSD\\source\\repos\\WebAPI2\\WebAPI2\\Controllers\\RegisterController.cs",
+              "RelativeToolTip": "WebAPI2\\Controllers\\RegisterController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:55:38.494Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
